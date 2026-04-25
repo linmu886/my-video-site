@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频播放页</title>
+    <style>
+        body { background: #000; padding: 20px; }
+        video { width: 100%; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <video controls><source src="2402cf62280d1faebeb390df83421216.mp4"></video>
+    <video controls><source src="2806597a721104011b918a4933fac8f0.mp4"></video>
+    <video controls><source src="ccf7ff1ad6ef4c9d7d853b9ac9abe76e.mp4"></video>
+    <video controls><source src="e55b587a05a4640678930f75f9c95264.mp4"></video>
+    <video controls><source src="ee6c315820313689227c5dc06d36a08b.mp4"></video>
+    <video controls><source src="f2ec4bd7da4d04b8217333e48c685390.mp4"></video>
+</body>
+</html>
